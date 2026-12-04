@@ -5,7 +5,7 @@
 class Diffnav < Formula
   desc "Git diff pager based on delta but with a file tree, à la GitHub"
   homepage "https://github.com/dlvhdr/diffnav"
-  version "0.13.1"
+  version "0.14.0"
   license "MIT"
 
   depends_on "git"
@@ -13,16 +13,16 @@ class Diffnav < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Darwin_x86_64.tar.gz"
-      sha256 "16dd53d1e0ef1450cd654ca5115e5dddd7c0a7860fc5a7a21f0838de900ae4c6"
+      url "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Darwin_x86_64.tar.gz"
+      sha256 "b22dce2d4f37fbdf7be6a7f8f5d356fa4ac5071d06502975f3d47d5076595f2c"
 
       define_method(:install) do
         bin.install "diffnav"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Darwin_arm64.tar.gz"
-      sha256 "dc400f3e5597d820b91dbcf3b798080774e96d6fa5ff18088500902126183dbf"
+      url "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Darwin_arm64.tar.gz"
+      sha256 "6d0ff024dc4bf52427583072d561dd4d3558702bcc7fedfecbbbd68160638391"
 
       define_method(:install) do
         bin.install "diffnav"
@@ -32,15 +32,15 @@ class Diffnav < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Linux_x86_64.tar.gz"
-      sha256 "5c162fb3ea3f248e8dea2a8d87f65599d6b9afb7ad1f5e6fe8af93278b344787"
+      url "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_x86_64.tar.gz"
+      sha256 "3ed8f2a7111e5c8e2ff241b119e857809dff26802a4206558872e7e88206a160"
       define_method(:install) do
         bin.install "diffnav"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Linux_arm64.tar.gz"
-      sha256 "59ce68b62b8c995faac1806ef9bbff8a7a96f67ce96fb562abe605e9dce1e666"
+      url "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_arm64.tar.gz"
+      sha256 "e6feb81920791ed11cdd0c57c8d525abb1b1167126951da3a294110f2a75fbf2"
       define_method(:install) do
         bin.install "diffnav"
       end
